@@ -1,4 +1,4 @@
-const CACHE = 'apctt-changsha-v4';
+const CACHE = 'apctt-changsha-v5';
 const SCOPE = new URL(self.registration.scope);
 const HOME = new URL('./index.html', SCOPE).href;
 const ASSETS = [
