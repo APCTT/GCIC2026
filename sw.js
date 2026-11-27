@@ -1,11 +1,13 @@
-const CACHE = 'apctt-changsha-v5';
+const CACHE = 'apctt-changsha-v6';
 const SCOPE = new URL(self.registration.scope);
 const HOME = new URL('./index.html', SCOPE).href;
 const ASSETS = [
   './index.html',
-  './style.css?v=4',
+  './style.css?v=6',
   './app.js?v=4',
   './manifest.webmanifest',
+  './apctt-logo.png',
+  './acca21-logo.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
 ].map(path => new URL(path, SCOPE).href);
